@@ -1,0 +1,1 @@
+# WEEKLY NERDTURD articles written by Joan Padolina
