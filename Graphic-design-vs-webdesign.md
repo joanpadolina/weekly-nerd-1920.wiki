@@ -38,4 +38,7 @@ Because you’re on the web, you want to have a working website for before desig
 
 The best practice is to always go back and forth. Code something and make it work, design a little and see some flaws and go back at coding again. Working like this will give you a fresh look at you design which create a better flow in seeing thing where it should or shouldn’t be.
 
-¬¬
+
+### source
+
+[medium about graphic design en webdesign](https://medium.com/mockplus/web-design-vs-graphic-design-whats-the-difference-4d96393fb5c9)
