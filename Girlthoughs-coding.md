@@ -32,9 +32,10 @@ Do what you are good at, they say. But now it feels like I’m doing where I’m
 
 
 
-Conclusion
+## Conclusion
 
 This will probably be cliché but, don’t always criticize the work and effort you put in coding. Instead be happy with the accomplishments even the tiniest bit is more helpful than always want to be better. It may feel like you’re not improving at all, but with coding the process tend to be invisible. It’s all in your mind and the thought to always want to remember every bits of coding. No, you don’t remember coding, you learn to grow with it. Over some time you get more handy with searching, or even understanding where the problem might be. That is what it’s all about. You don’t need to remember things, just figure out the problem and what you want to do with it. 
+
 Reading a lot of Stackoverflow codes can help make a difference, but don’t just copy-paste the line. Read it first and try to understand what is happening in this line. If you copy-paste like I did for a long time, you will end up with problems you can’t solve immediately.  If you don’t know the code, you’ll probably end up stuck at some point. Being stuck is the most time consuming ever and It’s mostly something stupid. 
 Start with the basic, keep it to YOUR level and don’t follow the nerd herd. Keep it at your own pace and ask question, how stupid they sound, someone else has been stuck at the same and they are more happy to explain what they did wrong and what you should do. Because this way they are also learning and trying to understand what they just did.
 
