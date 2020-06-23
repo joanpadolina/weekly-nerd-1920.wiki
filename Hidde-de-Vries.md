@@ -1,7 +1,7 @@
 # Notes 
 
 ![hidd1](https://imgur.com/vcOyzfq.png)
-![hidde2](https://imgur.com/vft7gkw)
+![hidde2](https://imgur.com/vft7gkw.png)
 
 ## W3C
 ## Hidde de Vries
@@ -25,3 +25,6 @@ Grid are being maintained by a small group of people but they are not getting en
 
 ## Interaction
 Graphic design is actually the same as Frontend. The web is your canvas, and you can create interaction with your canvas. Posters are not flexible, or interactive. You see a design and that's is it. But because of the web we can give the design life. A life to be interacted with, to be more than just a design. The user will then remember it more and the design will have more purpose.
+
+
+# Get rid of the standards and create something amazing.
