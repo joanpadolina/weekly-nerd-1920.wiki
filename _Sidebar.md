@@ -1,9 +1,9 @@
 ## Notes
-1. []()
-1. []()
-1. []()
-1. []()
-1. []()
+1. [Hidde de Vries](https://github.com/joanpadolina/weekly-nerd-1920/wiki/Hidde-de-Vries)
+1. [Functional Programming](https://github.com/joanpadolina/weekly-nerd-1920/wiki/Functional-Programming)
+1. [Defensive Programming](https://github.com/joanpadolina/weekly-nerd-1920/wiki/Defensive-Programming)
+1. [Smashing Magazine](https://github.com/joanpadolina/weekly-nerd-1920/wiki/Smashing-Magazine)
+1. [Funda](https://github.com/joanpadolina/weekly-nerd-1920/wiki/Funda)
 
 ## Articles
 1. [Graphic design == Webdesign](https://github.com/joanpadolina/weekly-nerd-1920/wiki/Graphic-design-vs-webdesign)
